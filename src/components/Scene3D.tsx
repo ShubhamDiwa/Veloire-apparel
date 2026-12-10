@@ -19,11 +19,11 @@ interface Scene3DProps {
 }
 
 const CAMERA_PRESETS: Record<CameraViewPreset, [number, number, number]> = {
-  '3/4': [2.6, 1.1, 3.6],
-  front: [0, 0.2, 4.4],
-  back: [0, 0.25, -4.4],
-  side: [4.4, 0.2, 0],
-  top: [0, 4.6, 0.5],
+  '3/4': [3.1, 1.25, 4.2],
+  front: [0, 0.25, 5.2],
+  back: [0, 0.3, -5.2],
+  side: [5.2, 0.25, 0],
+  top: [0, 5.2, 0.5],
 };
 
 /** Generates a subtle procedural woven textile / ripstop bump texture */

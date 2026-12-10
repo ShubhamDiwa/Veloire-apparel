@@ -47,15 +47,15 @@ export const Hero3D: React.FC<Hero3DProps> = ({
         }}
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
         {/* Left Editorial Column */}
-        <div className="lg:col-span-5 space-y-7">
+        <div className="lg:col-span-6 min-w-0 space-y-6">
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full glass-hud text-[11px] font-mono-tech tracking-[0.2em] uppercase text-[#22d3ee]">
             <span className="w-2 h-2 rounded-full bg-gradient-to-r from-[#22d3ee] to-[#fb7185] animate-pulse" />
             <span>Drop 04 // Chromatic Spatial Flagship</span>
           </div>
 
-          <h1 className="font-display text-5xl sm:text-6xl xl:text-7xl font-extrabold leading-[0.92] tracking-tight text-[#f8f9ff]">
+          <h1 className="font-display text-4xl sm:text-5xl xl:text-[3.4rem] font-extrabold leading-[0.96] tracking-tight text-[#f8f9ff] break-words">
             WEAR THE <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#22d3ee] via-[#a855f7] to-[#fb7185]">
               NEXT DIMENSION
@@ -157,7 +157,7 @@ export const Hero3D: React.FC<Hero3DProps> = ({
         </div>
 
         {/* Right Interactive 3D Stage */}
-        <div className="lg:col-span-7 relative h-[480px] sm:h-[580px] lg:h-[640px] rounded-3xl glass-hud overflow-hidden">
+        <div className="lg:col-span-6 relative h-[480px] sm:h-[580px] lg:h-[620px] rounded-3xl glass-hud overflow-hidden">
           <div className="absolute top-5 left-5 z-20 flex items-center gap-2">
             <div className="px-3 py-1.5 rounded-lg bg-black/55 backdrop-blur-md border border-white/10 text-[11px] font-mono-tech text-[#f8f9ff] flex items-center gap-2">
               <RotateCw className="w-3.5 h-3.5 text-[#22d3ee] animate-spin" style={{ animationDuration: '9s' }} />
